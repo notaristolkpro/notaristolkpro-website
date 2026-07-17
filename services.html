@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — NotarisTolk Pro</title>
+<style>
+  :root {
+    --cream:#F7F2E7; --brown-dark:#2B2318; --brown-deep:#3B2E1E;
+    --gold:#A9822E; --btn-bg:#8B7040; --text-body:#4A4438; --border:#E4DCC8;
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Arial, Helvetica, sans-serif; color:var(--text-body); background:#FFFFFF; }
+  a { text-decoration:none; }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+
+  header { background:#FFFFFF; border-bottom:1px solid var(--border); padding: 18px 0; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:24px; }
+  .logo img { height:60px; display:block; }
+  nav ul { list-style:none; display:flex; gap:22px; margin:0; padding:0; }
+  nav a { color:var(--brown-dark); font-size:13px; letter-spacing:.03em; font-weight:600; }
+  nav a.active { color:var(--gold); border-bottom:2px solid var(--gold); padding-bottom:4px; }
+  nav a:hover { color:var(--gold); }
+  .header-right { display:flex; align-items:center; gap:18px; }
+  .lang-toggle { font-size:13px; font-weight:700; }
+  .lang-toggle a { color:var(--brown-dark); }
+  .lang-toggle a.lang-active { color:var(--gold); }
+  .lang-toggle span { color:var(--gold); }
+  .btn-gold { background:var(--btn-bg); color:var(--cream); font-size:13px; font-weight:700; padding:12px 20px; border-radius:6px; display:inline-block; }
+  .btn-gold:hover { opacity:.9; }
+  .accent-bar { background:var(--brown-deep); height:14px; }
+  .breadcrumb { font-size:13px; color:#8A8272; padding:16px 0; }
+  .breadcrumb a { color:#8A8272; }
+
+  .services-hero { background:var(--cream); padding: 48px 0 56px; text-align:center; }
+  .eyebrow { color:var(--gold); font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; margin:0 0 14px; }
+  .services-hero h1 { font-family: Georgia, serif; color:var(--brown-dark); font-size:36px; line-height:1.3; margin:0 0 18px; }
+  .services-hero h1 em { color:var(--gold); font-style:italic; }
+  .services-hero p { font-size:16px; line-height:1.7; color:var(--text-body); max-width:560px; margin:0 auto; }
+
+  .services-grid { padding: 56px 0 72px; }
+  .grid-2 { display:grid; grid-template-columns: repeat(2, 1fr); gap:24px; }
+  .service-card { border:1px solid var(--border); border-radius:12px; padding:40px 36px; background:#FFFFFF; }
+  .service-icon { width:56px; height:56px; border:1.5px solid var(--gold); border-radius:8px; display:flex; align-items:center; justify-content:center; margin-bottom:24px; }
+  .service-icon svg { width:26px; height:26px; }
+  .service-card h3 { font-family: Georgia, serif; color:var(--brown-dark); font-size:22px; margin:0 0 14px; }
+  .service-card p { font-size:15px; line-height:1.75; margin:0 0 18px; }
+  .service-card p em { color:var(--gold); font-style:italic; }
+  .service-card h4 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--brown-dark); margin:0 0 10px; }
+  .covers-list { list-style:none; margin:0 0 22px; padding:0; }
+  .covers-list li { font-size:14px; line-height:1.8; padding-left:20px; position:relative; }
+  .covers-list li:before { content:"✓"; color:var(--gold); position:absolute; left:0; }
+  .tag-row { display:flex; flex-wrap:wrap; gap:10px; }
+  .tag { background:var(--cream); color:var(--text-body); font-size:13px; padding:8px 14px; border-radius:6px; }
+
+  @media (max-width: 760px) {
+    nav ul { display:none; }
+    .grid-2 { grid-template-columns: 1fr; }
+    .services-hero h1 { font-size:26px; }
+  }
+
+  .ntp-footer { background:var(--brown-deep); color:var(--cream); padding: 48px 24px 24px; }
+  .ntp-footer a { text-decoration:none; color:#D9CDB0; }
+  .ntp-footer a:hover { color:var(--gold); }
+  .ntp-footer-inner { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 32px; }
+  .ntp-footer-col h4 { color:var(--cream); font-size:13px; font-weight:700; margin: 0 0 14px; text-transform: uppercase; letter-spacing: .04em; }
+  .ntp-footer-col p { font-size:14px; line-height:1.7; color:#D9CDB0; margin:0; }
+  .ntp-footer-col ul { list-style:none; padding:0; margin:0; }
+  .ntp-footer-col li { margin-bottom:8px; font-size:14px; }
+  .ntp-footer-legal { max-width:1140px; margin: 32px auto 0; font-size:12px; color:#B5A98A; text-align:center; border-top: 1px solid rgba(247,242,231,0.15); padding-top: 20px; }
+  .ntp-contact-buttons { display:flex; gap:10px; margin-top: 14px; flex-wrap: wrap; }
+  .ntp-btn-call, .ntp-btn-whatsapp { display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:600; padding:9px 14px; border-radius:6px; background:var(--gold); color:var(--brown-dark) !important; }
+  @media (max-width: 800px) { .ntp-footer-inner { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="homepage.html" class="logo"><img src="images/logo.png" alt="NotarisTolk Pro"></a>
+    <nav>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="homepage.html#languages">Languages</a></li>
+        <li><a href="tarieven.html">Prices</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-right">
+      <div class="lang-toggle"><a href="services.html" class="lang-active">EN</a> <span>·</span> <a href="services-nl.html">NL</a></div>
+      <a href="contact.html" class="btn-gold">Book Interpreter</a>
+    </div>
+  </div>
+</header>
+<div class="accent-bar"></div>
+
+<div class="breadcrumb"><div class="wrap"><a href="homepage.html">Home</a> &rsaquo; Services</div></div>
+
+<section class="services-hero">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h1>Every deed demands a <em>different listening</em>.</h1>
+    <p>Dutch notarial practice is precise. Our interpretation matches that precision — across every type of deed.</p>
+  </div>
+</section>
+
+<section class="services-grid">
+  <div class="wrap">
+    <div class="grid-2">
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#A9822E" stroke-width="1.5"><path d="M3 11l9-7 9 7"/><path d="M5 10v9h14v-9"/><path d="M9 19v-5h6v5"/></svg>
+        </div>
+        <h3>Real Estate</h3>
+        <p>Transfer deeds (<em>leveringsakte</em>), mortgage deeds (<em>hypotheekakte</em>), and purchase agreements interpreted with the precision your notary requires. Property transactions move fast and involve figures, dates, and conditions that must be understood exactly — not approximately.</p>
+        <h4>What this covers</h4>
+        <ul class="covers-list">
+          <li>Transfer of ownership (levering) at completion</li>
+          <li>Mortgage deed signing and lender conditions</li>
+          <li>Purchase agreement clauses and dissolving conditions</li>
+          <li>Bank guarantee and deposit terms</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Leveringsakte</span>
+          <span class="tag">Hypotheekakte</span>
+          <span class="tag">Koopovereenkomst</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#A9822E" stroke-width="1.5"><path d="M3 21V12l4-2.5V12l4-2.5V12l4-2.5V12l3-2v11z"/><path d="M3 21h15"/><path d="M6 17v-2"/><path d="M10 17v-2"/><path d="M14 17v-2"/></svg>
+        </div>
+        <h3>Corporate</h3>
+        <p>Incorporation deeds (<em>oprichtingsakte</em>), shareholder agreements, and share transfers — interpreted clearly for founders and investors. Getting the structure and terminology right at formation avoids costly corrections later.</p>
+        <h4>What this covers</h4>
+        <ul class="covers-list">
+          <li>BV / company incorporation at the notary</li>
+          <li>Articles of association (statuten) and amendments</li>
+          <li>Shareholder and shareholder-resolution meetings</li>
+          <li>Share transfer deeds for founders and investors</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Oprichtingsakte</span>
+          <span class="tag">Aandelenoverdracht</span>
+          <span class="tag">Statutenwijziging</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#A9822E" stroke-width="1.5"><rect x="5" y="3" width="10" height="14" rx="1"/><path d="M8 7h4"/><path d="M8 10h4"/><path d="M8 13h2"/><path d="M14 15l6-6 2 2-6 6h-2v-2z"/></svg>
+        </div>
+        <h3>Wills &amp; Marriage</h3>
+        <p>Testaments, prenuptial agreements (<em>huwelijkse voorwaarden</em>), and cohabitation contracts. Sensitive moments handled with full legal rigour — these deeds shape family and inheritance outcomes for decades, so precision matters as much as tact.</p>
+        <h4>What this covers</h4>
+        <ul class="covers-list">
+          <li>Last will and testament (testament) signing</li>
+          <li>Prenuptial and postnuptial agreements</li>
+          <li>Cohabitation contracts (samenlevingscontract)</li>
+          <li>Life certificate and power of attorney deeds</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Testament</span>
+          <span class="tag">Huwelijkse voorwaarden</span>
+          <span class="tag">Samenlevingscontract</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#A9822E" stroke-width="1.5"><path d="M3 4h7l-1.5 2.5 1.5 2.5-1.5 2.5 1.5 2.5-1.5 2.5H3z"/><path d="M21 4h-7l1.5 2.5-1.5 2.5 1.5 2.5-1.5 2.5 1.5 2.5h7z"/></svg>
+        </div>
+        <h3>Division of Assets</h3>
+        <p>Following divorce or inheritance, the division deed (<em>akte van verdeling</em>) settles ownership. Sensitive material, accurately conveyed — these appointments often follow a difficult period, and clarity on who receives what closes that chapter cleanly.</p>
+        <h4>What this covers</h4>
+        <ul class="covers-list">
+          <li>Division of the marital estate after divorce</li>
+          <li>Estate division deeds (erfrecht) after inheritance</li>
+          <li>Property and asset allocation between parties</li>
+          <li>Boedelverdeling settlement appointments</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Akte van verdeling</span>
+          <span class="tag">Erfrecht</span>
+          <span class="tag">Boedelverdeling</span>
+        </div>
+      </div>
+
+    </div>
+    <p style="text-align:center; margin-top:36px;"><a href="contact.html" class="btn-gold">Request an interpreter</a></p>
+  </div>
+</section>
+
+<footer class="ntp-footer">
+  <div class="ntp-footer-inner">
+    <div class="ntp-footer-col">
+      <h4>NotarisTolk Pro</h4>
+      <p>A specialist bureau of sworn C1-level interpreters for Dutch notarial deeds. Rbtv-certified, serving the Randstad region.</p>
+      <p style="margin-top:14px;">Handelsnaam van Arass Outdoor VOF<br>KVK: 89214307<br>Burgemeester Caan van Necklaan 313<br>2262 GL Leidschendam</p>
+      <div class="ntp-contact-buttons">
+        <a href="tel:+31618767269" class="ntp-btn-call">Call now</a>
+        <a href="https://wa.me/31618767269" class="ntp-btn-whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="ntp-footer-col">
+      <h4>Site</h4>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="tarieven.html">Prices</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="ntp-footer-col">
+      <h4>Cities</h4>
+      <ul>
+        <li><a href="homepage.html#coverage">Amsterdam</a></li>
+        <li><a href="homepage.html#coverage">The Hague</a></li>
+        <li><a href="homepage.html#coverage">Rotterdam</a></li>
+        <li><a href="homepage.html#coverage">Leiden</a></li>
+        <li><a href="homepage.html#coverage">Delft</a></li>
+        <li><a href="homepage.html#coverage">Zoetermeer</a></li>
+      </ul>
+    </div>
+    <div class="ntp-footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/algemene-voorwaarden">Algemene voorwaarden</a></li>
+        <li><a href="/terms-and-conditions">Terms and conditions</a></li>
+        <li><a href="/privacybeleid">Privacybeleid / Privacy policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ntp-footer-legal">&copy; <span id="ntp-year"></span> NotarisTolk Pro — KVK 89214307.</div>
+</footer>
+
+<script>document.getElementById('ntp-year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

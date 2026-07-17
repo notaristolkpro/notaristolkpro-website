@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ — NotarisTolk Pro</title>
+<style>
+  :root {
+    --cream:#F7F2E7; --brown-dark:#2B2318; --brown-deep:#3B2E1E;
+    --gold:#A9822E; --btn-bg:#8B7040; --text-body:#4A4438; --border:#E4DCC8;
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Arial, Helvetica, sans-serif; color:var(--text-body); background:#FFFFFF; }
+  a { text-decoration:none; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+  .eyebrow { color:var(--gold); font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; margin:0 0 14px; }
+  h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; color:var(--brown-dark); }
+  em { color:var(--gold); font-style:italic; }
+
+  header { background:#FFFFFF; border-bottom:1px solid var(--border); padding: 18px 0; }
+  header .inner { max-width:1140px; margin:0 auto; padding:0 24px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+  .logo img { height:60px; display:block; }
+  nav ul { list-style:none; display:flex; gap:22px; margin:0; padding:0; }
+  nav a { color:var(--brown-dark); font-size:13px; letter-spacing:.03em; font-weight:600; }
+  nav a.active { color:var(--gold); border-bottom:2px solid var(--gold); padding-bottom:4px; }
+  nav a:hover { color:var(--gold); }
+  .header-right { display:flex; align-items:center; gap:18px; }
+  .lang-toggle { font-size:13px; font-weight:700; color:var(--brown-dark); }
+  .lang-toggle span { color:var(--gold); }
+  .btn-gold { background:var(--btn-bg); color:var(--cream); font-size:13px; font-weight:700; padding:12px 20px; border-radius:6px; display:inline-block; }
+  .lang-toggle a { color:var(--brown-dark); }
+  .lang-toggle a.lang-active { color:var(--gold); }
+  .accent-bar { background:var(--brown-deep); height:14px; }
+  .breadcrumb { font-size:13px; color:#8A8272; padding:16px 0; max-width:1140px; margin:0 auto; padding-left:24px; padding-right:24px; }
+  .breadcrumb a { color:#8A8272; }
+
+  .page-hero { background:var(--cream); padding: 48px 0; text-align:center; }
+  .page-hero .wrap { max-width:1140px; }
+  .page-hero h1 { font-size:34px; margin:0 0 12px; }
+  .page-hero p { font-size:15px; max-width:560px; margin:0 auto; }
+
+  .section { padding: 56px 0; }
+  details { border-bottom:1px solid var(--border); padding:18px 0; }
+  summary { font-family: Georgia, serif; font-size:16px; color:var(--brown-dark); cursor:pointer; font-weight:normal; }
+  details p { font-size:14px; line-height:1.7; margin:12px 0 0; }
+
+  @media (max-width: 640px) { nav ul { display:none; } .page-hero h1 { font-size:26px; } }
+
+  .ntp-footer { background:var(--brown-deep); color:var(--cream); padding: 48px 24px 24px; }
+  .ntp-footer a { text-decoration:none; color:#D9CDB0; }
+  .ntp-footer a:hover { color:var(--gold); }
+  .ntp-footer-inner { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 32px; }
+  .ntp-footer-col h4 { color:var(--cream); font-size:13px; font-weight:700; margin: 0 0 14px; text-transform: uppercase; letter-spacing: .04em; }
+  .ntp-footer-col p { font-size:14px; line-height:1.7; color:#D9CDB0; margin:0; }
+  .ntp-footer-col ul { list-style:none; padding:0; margin:0; }
+  .ntp-footer-col li { margin-bottom:8px; font-size:14px; }
+  .ntp-footer-legal { max-width:1140px; margin: 32px auto 0; font-size:12px; color:#B5A98A; text-align:center; border-top: 1px solid rgba(247,242,231,0.15); padding-top: 20px; }
+  .ntp-contact-buttons { display:flex; gap:10px; margin-top: 14px; flex-wrap: wrap; }
+  .ntp-btn-call, .ntp-btn-whatsapp { display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:600; padding:9px 14px; border-radius:6px; background:var(--gold); color:var(--brown-dark) !important; }
+  @media (max-width: 800px) { .ntp-footer-inner { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <a href="homepage.html" class="logo"><img src="images/logo.png" alt="NotarisTolk Pro"></a>
+    <nav>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="homepage.html#languages">Languages</a></li>
+        <li><a href="tarieven.html">Prices</a></li>
+        <li><a href="faq.html" class="active">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-right">
+      <div class="lang-toggle"><a href="faq.html" class="lang-active">EN</a> <span>·</span> <a href="faq-nl.html">NL</a></div>
+      <a href="contact.html" class="btn-gold">Book Interpreter</a>
+    </div>
+  </div>
+</header>
+<div class="accent-bar"></div>
+
+<div class="breadcrumb"><a href="homepage.html">Home</a> &rsaquo; FAQ</div>
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Frequently Asked Questions</p>
+    <h1>Everything you need to know.</h1>
+    <p>Common questions about sworn interpreters for Dutch notarial deeds.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+
+    <details>
+      <summary>When is a sworn interpreter required at a Dutch notary?</summary>
+      <p>Under Dutch law (Article 42 of the <em>Wet op het notarisambt</em> / Notarial Profession Act), a notary must ensure that all parties fully understand the contents of a deed. If one of the parties does not speak sufficient Dutch, the presence of a sworn interpreter is legally mandatory. The interpreter must also co-sign the notarial deed.</p>
+    </details>
+    <details>
+      <summary>What is the difference between a C1 and B2 interpreter?</summary>
+      <p>The Dutch Register of Sworn Interpreters (Rbtv) recognizes two levels: B2 and C1. C1 interpreters have completed advanced specialized training and have demonstrable experience in specific domains such as notarial law. B2 interpreters are general-purpose and typically lack the specialized legal knowledge required for complex notarial deeds. The KNB explicitly recommends using C1-level interpreters for notarial work. All NotarisTolk Pro interpreters are C1-certified.</p>
+    </details>
+    <details>
+      <summary>Can a family member or friend act as interpreter at the notary?</summary>
+      <p>No. For official notarial deeds, the interpreter must be independent and registered in the Dutch Register of Sworn Interpreters and Translators (Rbtv). Family members or friends are not legally permitted to act as interpreters in notarial proceedings, as independence and professional certification are required to protect all parties.</p>
+    </details>
+    <details>
+      <summary>How far in advance should I book a sworn interpreter?</summary>
+      <p>We recommend booking at least 14–21 working days in advance to ensure optimal availability. However, NotarisTolk Pro specializes in fast matching and can often accommodate urgent requests within 24–48 hours, depending on language and location.</p>
+    </details>
+    <details>
+      <summary>Which languages does NotarisTolk Pro offer?</summary>
+      <p>We provide sworn C1-level interpreters in 13 languages: English, Turkish, German, French, Spanish, Arabic, Mandarin Chinese, Farsi (Persian), Hindi, Japanese, Portuguese, Hungarian, and Serbian. English and Turkish are served in-house; other languages are served by our vetted network of C1-certified interpreters.</p>
+    </details>
+    <details>
+      <summary>What areas does NotarisTolk Pro serve?</summary>
+      <p>Our primary service area is the Randstad region of the Netherlands, including Amsterdam, The Hague, Rotterdam, Leiden, Delft, Zoetermeer, Leidschendam, Pijnacker, and Lansingerland. We can also serve other regions in the Netherlands upon request — please mention this in your booking.</p>
+    </details>
+    <details>
+      <summary>What types of notarial deeds do your interpreters cover?</summary>
+      <p>Our interpreters specialize in all types of Dutch notarial deeds: real estate deeds (leveringsakte, hypotheekakte), corporate deeds (oprichtingsakte, share transfers), wills and testaments, marriage and cohabitation contracts (huwelijkse voorwaarden, samenlevingscontract), and division of assets (akte van verdeling).</p>
+    </details>
+    <details>
+      <summary>What does Rbtv registration mean?</summary>
+      <p>Rbtv stands for <em>Register beëdigde tolken en vertalers</em> — the Dutch Register of Sworn Interpreters and Translators. It is maintained by the Dutch government (Bureau Wbtv) and certifies interpreters who have met strict requirements for education, competence, and integrity. Only Rbtv-registered interpreters may legally serve as sworn interpreters in official proceedings, including notarial deeds.</p>
+    </details>
+
+    <p style="text-align:center; margin-top:40px;"><a href="contact.html" class="btn-gold">Still have a question? Contact us</a></p>
+  </div>
+</section>
+
+<footer class="ntp-footer">
+  <div class="ntp-footer-inner">
+    <div class="ntp-footer-col">
+      <h4>NotarisTolk Pro</h4>
+      <p>A specialist bureau of sworn C1-level interpreters for Dutch notarial deeds. Rbtv-certified, serving the Randstad region.</p>
+      <p style="margin-top:14px;">Handelsnaam van Arass Outdoor VOF<br>KVK: 89214307<br>Burgemeester Caan van Necklaan 313<br>2262 GL Leidschendam</p>
+      <div class="ntp-contact-buttons">
+        <a href="tel:+31618767269" class="ntp-btn-call">Call now</a>
+        <a href="https://wa.me/31618767269" class="ntp-btn-whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="ntp-footer-col">
+      <h4>Site</h4>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="tarieven.html">Prices</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="ntp-footer-col">
+      <h4>Cities</h4>
+      <ul>
+        <li><a href="homepage.html#coverage">Amsterdam</a></li>
+        <li><a href="homepage.html#coverage">The Hague</a></li>
+        <li><a href="homepage.html#coverage">Rotterdam</a></li>
+        <li><a href="homepage.html#coverage">Leiden</a></li>
+        <li><a href="homepage.html#coverage">Delft</a></li>
+        <li><a href="homepage.html#coverage">Zoetermeer</a></li>
+      </ul>
+    </div>
+    <div class="ntp-footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/algemene-voorwaarden">Algemene voorwaarden</a></li>
+        <li><a href="/terms-and-conditions">Terms and conditions</a></li>
+        <li><a href="/privacybeleid">Privacybeleid / Privacy policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ntp-footer-legal">&copy; <span id="ntp-year"></span> NotarisTolk Pro — KVK 89214307.</div>
+</footer>
+
+<script>document.getElementById('ntp-year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

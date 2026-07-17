@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — NotarisTolk Pro</title>
+<style>
+  :root {
+    --cream:#F7F2E7; --brown-dark:#2B2318; --brown-deep:#3B2E1E;
+    --gold:#A9822E; --btn-bg:#8B7040; --text-body:#4A4438; --border:#E4DCC8;
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Arial, Helvetica, sans-serif; color:var(--text-body); background:#FFFFFF; }
+  a { text-decoration:none; }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+  .eyebrow { color:var(--gold); font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; margin:0 0 14px; }
+  h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; color:var(--brown-dark); }
+
+  header { background:#FFFFFF; border-bottom:1px solid var(--border); padding: 18px 0; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:24px; }
+  .logo img { height:60px; display:block; }
+  nav ul { list-style:none; display:flex; gap:22px; margin:0; padding:0; }
+  nav a { color:var(--brown-dark); font-size:13px; letter-spacing:.03em; font-weight:600; }
+  nav a.active { color:var(--gold); border-bottom:2px solid var(--gold); padding-bottom:4px; }
+  nav a:hover { color:var(--gold); }
+  .header-right { display:flex; align-items:center; gap:18px; }
+  .lang-toggle { font-size:13px; font-weight:700; }
+  .lang-toggle a { color:var(--brown-dark); }
+  .lang-toggle a.lang-active { color:var(--gold); }
+  .lang-toggle span { color:var(--gold); }
+  .btn-gold { background:var(--btn-bg); color:var(--cream); font-size:13px; font-weight:700; padding:12px 20px; border-radius:6px; display:inline-block; border:none; cursor:pointer; }
+  .accent-bar { background:var(--brown-deep); height:14px; }
+  .breadcrumb { font-size:13px; color:#8A8272; padding:16px 0; }
+  .breadcrumb a { color:#8A8272; }
+
+  .page-hero { background:var(--cream); padding: 48px 0; text-align:center; }
+  .page-hero h1 { font-size:34px; margin:0 0 12px; }
+  .page-hero p { font-size:15px; max-width:600px; margin:0 auto; }
+
+  .section { padding: 56px 0; }
+  .booking-grid { display:grid; grid-template-columns: 1.6fr 1fr; gap:40px; }
+  .form-card { background:var(--cream); border:1px solid var(--border); border-radius:12px; padding:32px; }
+  .form-row { display:grid; grid-template-columns: 1fr 1fr; gap:16px; margin-bottom:16px; }
+  .field { display:flex; flex-direction:column; gap:6px; margin-bottom:16px; }
+  .field label { font-size:14px; font-weight:700; color:var(--brown-dark); }
+  .field input, .field select, .field textarea { border:1px solid var(--border); border-radius:6px; padding:11px 14px; font-size:15px; font-family:inherit; background:#FFFFFF; }
+  .checkbox-group { display:grid; grid-template-columns: 1fr 1fr; gap:12px; background:#FFFFFF; border:1px solid var(--border); border-radius:6px; padding:16px; }
+  .checkbox-item { display:flex; align-items:center; gap:8px; font-size:15px; }
+  .checkbox-item input { width:17px; height:17px; accent-color:var(--gold); }
+  .field-hint { font-size:13px; color:#8A8272; margin:2px 0 0; }
+  .side-box { background:#FFFFFF; border:1px solid var(--border); border-radius:12px; padding:24px; margin-bottom:20px; }
+  .side-box h3 { font-size:18px; margin:0 0 12px; }
+  .side-box p { font-size:15px; line-height:1.7; margin:0 0 14px; }
+  .side-box ul { list-style:none; margin:0; padding:0; }
+  .side-box li { font-size:14px; line-height:1.8; padding-left:16px; position:relative; }
+  .side-box li:before { content:"–"; position:absolute; left:0; color:var(--gold); }
+  .form-note { font-size:13px; color:#8A8272; margin-top:14px; }
+
+  @media (max-width: 800px) { .booking-grid { grid-template-columns: 1fr; } .form-row, .checkbox-group { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { nav ul { display:none; } .page-hero h1 { font-size:26px; } }
+
+  .ntp-footer { background:var(--brown-deep); color:var(--cream); padding: 48px 24px 24px; }
+  .ntp-footer a { text-decoration:none; color:#D9CDB0; }
+  .ntp-footer a:hover { color:var(--gold); }
+  .ntp-footer-inner { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 32px; }
+  .ntp-footer-col h4 { color:var(--cream); font-size:13px; font-weight:700; margin: 0 0 14px; text-transform: uppercase; letter-spacing: .04em; }
+  .ntp-footer-col p { font-size:14px; line-height:1.7; color:#D9CDB0; margin:0; }
+  .ntp-footer-col ul { list-style:none; padding:0; margin:0; }
+  .ntp-footer-col li { margin-bottom:8px; font-size:14px; }
+  .ntp-footer-legal { max-width:1140px; margin: 32px auto 0; font-size:12px; color:#B5A98A; text-align:center; border-top: 1px solid rgba(247,242,231,0.15); padding-top: 20px; }
+  .ntp-contact-buttons { display:flex; gap:10px; margin-top: 14px; flex-wrap: wrap; }
+  .ntp-btn-call, .ntp-btn-whatsapp { display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:600; padding:9px 14px; border-radius:6px; background:var(--gold); color:var(--brown-dark) !important; }
+  @media (max-width: 800px) { .ntp-footer-inner { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="homepage-nl.html" class="logo"><img src="images/logo.png" alt="NotarisTolk Pro"></a>
+    <nav>
+      <ul>
+        <li><a href="homepage-nl.html">Home</a></li>
+        <li><a href="about-nl.html">Over ons</a></li>
+        <li><a href="services-nl.html">Diensten</a></li>
+        <li><a href="homepage-nl.html#languages">Talen</a></li>
+        <li><a href="tarieven-nl.html">Tarieven</a></li>
+        <li><a href="faq-nl.html">Veelgestelde vragen</a></li>
+        <li><a href="contact-nl.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-right">
+      <div class="lang-toggle"><a href="contact.html">EN</a> <span>·</span> <a href="contact-nl.html" class="lang-active">NL</a></div>
+      <a href="#form" class="btn-gold">Tolk aanvragen</a>
+    </div>
+  </div>
+</header>
+<div class="accent-bar"></div>
+
+<div class="breadcrumb"><div class="wrap"><a href="homepage-nl.html">Home</a> &rsaquo; Contact</div></div>
+
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Tolk boeken</p>
+    <h1>Vraag een beëdigd tolk aan</h1>
+    <p>Vul hieronder uw afspraakgegevens in. Wij reageren binnen één werkdag en koppelen de juiste tolk aan uw akte, taal en locatie.</p>
+  </div>
+</section>
+
+<section class="section" id="form">
+  <div class="wrap">
+    <div class="booking-grid">
+      <div class="form-card">
+        <form id="booking-form">
+          <div class="form-row">
+            <div class="field"><label>Volledige naam *</label><input type="text" name="full_name" required></div>
+            <div class="field"><label>E-mailadres *</label><input type="email" name="email" required></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label>Telefoonnummer *</label><input type="tel" name="phone" required></div>
+            <div class="field"><label>Naam notariskantoor *</label><input type="text" name="notary_office" required></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label>Gewenste datum *</label><input type="date" name="preferred_date" required></div>
+            <div class="field"><label>Gewenste tijd</label><input type="time" name="preferred_time"></div>
+          </div>
+
+          <div class="field">
+            <label>Type akte * <span style="font-weight:400; color:#8A8272;">(vink alles aan wat van toepassing is)</span></label>
+            <div class="checkbox-group">
+              <label class="checkbox-item"><input type="checkbox" name="deed_type[]" value="Real Estate"> Onroerend goed (leveringsakte / hypotheekakte)</label>
+              <label class="checkbox-item"><input type="checkbox" name="deed_type[]" value="Corporate"> Zakelijk (oprichtingsakte / aandelenoverdracht)</label>
+              <label class="checkbox-item"><input type="checkbox" name="deed_type[]" value="Wills & Marriage"> Testament &amp; huwelijk (testament / huwelijkse voorwaarden)</label>
+              <label class="checkbox-item"><input type="checkbox" name="deed_type[]" value="Division of Assets"> Boedelverdeling (akte van verdeling)</label>
+              <label class="checkbox-item"><input type="checkbox" name="deed_type[]" value="Other"> Anders</label>
+            </div>
+            <p class="field-hint">Meerdere aktes in één afspraak? Vink aan wat van toepassing is.</p>
+          </div>
+
+          <div class="field">
+            <label>Gewenste taal/talen * <span style="font-weight:400; color:#8A8272;">(vink alles aan wat van toepassing is)</span></label>
+            <div class="checkbox-group">
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="English"> Engels</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="Turkish"> Turks (Türkçe)</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="German"> Duits (Deutsch)</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="French"> Frans (Français)</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="Spanish"> Spaans (Español)</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="Arabic"> Arabisch (العربية)</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="Mandarin Chinese"> Mandarijn (中文)</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="Farsi / Persian"> Perzisch / Farsi (فارسی)</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="Hindi"> Hindi (हिन्दी)</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="Japanese"> Japans (日本語)</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="Portuguese"> Portugees (Português)</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="Hungarian"> Hongaars (Magyar)</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="Serbian"> Servisch (Српски)</label>
+              <label class="checkbox-item"><input type="checkbox" name="language[]" value="Other" id="lang-other-check"> Anders (niet in de lijst)</label>
+            </div>
+            <p class="field-hint">Staat uw taal er niet bij? Vink "Anders" aan en specificeer hieronder — wij werken op aanvraag met een breder netwerk van C1-gecertificeerde tolken.</p>
+            <input type="text" name="language_other" placeholder="Geef de gewenste taal op" style="border:1px solid var(--border); border-radius:6px; padding:11px 14px; font-size:15px; font-family:inherit; background:#FFFFFF; margin-top:10px; width:100%;">
+          </div>
+
+          <div class="field">
+            <label>Plaats / locatie van de afspraak *</label>
+            <input type="text" name="city" required>
+          </div>
+
+          <div class="field">
+            <label>Aanvullende opmerkingen</label>
+            <textarea name="notes" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn-gold" style="width:100%; padding:14px;">Boekingsaanvraag versturen</button>
+          <p class="form-note">Wij reageren binnen één werkdag. Uw gegevens worden verwerkt conform ons <a href="/privacybeleid" style="color:var(--gold);">privacybeleid</a>.</p>
+        </form>
+      </div>
+      <div>
+        <div class="side-box">
+          <h3>Direct contact</h3>
+          <p><strong>E-mail</strong><br>info@notaristolkpro.nl</p>
+          <p><strong>Reactietijd</strong><br>Binnen 1 werkdag</p>
+          <p style="margin:0;"><strong>Werkgebied</strong><br>Randstad &amp; omstreken</p>
+        </div>
+        <div class="side-box">
+          <h3>Boekingstips</h3>
+          <ul>
+            <li>Boek minimaal 14–21 werkdagen van tevoren voor de beste beschikbaarheid</li>
+            <li>Spoedaanvragen (24–48u) mogelijk, afhankelijk van de taal</li>
+            <li>Vink elk aktetype aan dat van toepassing is voor de beste tolkmatch</li>
+            <li>Wij regelen de planning rechtstreeks met uw notariskantoor</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="ntp-footer">
+  <div class="ntp-footer-inner">
+    <div class="ntp-footer-col">
+      <h4>NotarisTolk Pro</h4>
+      <p>Een gespecialiseerd bureau van beëdigde tolken op C1-niveau voor Nederlandse notariële akten. Rbtv-gecertificeerd, actief in de Randstad.</p>
+      <p style="margin-top:14px;">Handelsnaam van Arass Outdoor VOF<br>KVK: 89214307<br>Burgemeester Caan van Necklaan 313<br>2262 GL Leidschendam</p>
+      <div class="ntp-contact-buttons">
+        <a href="tel:+31618767269" class="ntp-btn-call">Bel nu</a>
+        <a href="https://wa.me/31618767269" class="ntp-btn-whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="ntp-footer-col">
+      <h4>Site</h4>
+      <ul>
+        <li><a href="homepage-nl.html">Home</a></li>
+        <li><a href="about-nl.html">Over ons</a></li>
+        <li><a href="services-nl.html">Diensten</a></li>
+        <li><a href="tarieven-nl.html">Tarieven</a></li>
+        <li><a href="faq-nl.html">Veelgestelde vragen</a></li>
+        <li><a href="contact-nl.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="ntp-footer-col">
+      <h4>Steden</h4>
+      <ul>
+        <li><a href="homepage-nl.html#coverage">Amsterdam</a></li>
+        <li><a href="homepage-nl.html#coverage">Den Haag</a></li>
+        <li><a href="homepage-nl.html#coverage">Rotterdam</a></li>
+        <li><a href="homepage-nl.html#coverage">Leiden</a></li>
+        <li><a href="homepage-nl.html#coverage">Delft</a></li>
+        <li><a href="homepage-nl.html#coverage">Zoetermeer</a></li>
+      </ul>
+    </div>
+    <div class="ntp-footer-col">
+      <h4>Juridisch</h4>
+      <ul>
+        <li><a href="/algemene-voorwaarden">Algemene voorwaarden</a></li>
+        <li><a href="/terms-and-conditions">Terms and conditions</a></li>
+        <li><a href="/privacybeleid">Privacybeleid</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ntp-footer-legal">&copy; <span id="ntp-year"></span> NotarisTolk Pro — KVK 89214307.</div>
+</footer>
+
+<script>document.getElementById('ntp-year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
